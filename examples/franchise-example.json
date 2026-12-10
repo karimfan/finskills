@@ -1,0 +1,39 @@
+{
+  "name": "Fast-casual franchise, new unit (fictional)",
+  "deal_type": "franchise",
+  "currency": "USD",
+  "hold_years": 7,
+  "uses": {
+    "purchase_price": 0,
+    "franchise_fee": 40000,
+    "buildout_and_leasehold": 420000,
+    "equipment_and_signage": 160000,
+    "opening_inventory_and_training": 35000,
+    "working_capital_reserve": 75000
+  },
+  "loans": [
+    {"name": "SBA 7(a)", "amount": 500000, "rate": 0.105, "amort_years": 10}
+  ],
+  "operations": {
+    "revenue": [900000, 1080000, 1180000, 1215000, 1250000, 1290000, 1330000],
+    "variable_costs_pct": {
+      "food_and_packaging": 0.30,
+      "royalty": 0.06,
+      "ad_fund": 0.03,
+      "card_and_delivery_fees": 0.04
+    },
+    "fixed_costs": {
+      "hourly_labor": 260000,
+      "general_manager": 65000,
+      "rent_and_cam": 96000,
+      "utilities": 24000,
+      "insurance_and_other": 30000
+    },
+    "fixed_cost_growth": 0.03,
+    "capex_pct_revenue": 0.01,
+    "manager_salary": 65000
+  },
+  "exit_basis": "sde",
+  "exit_multiple": 2.5,
+  "selling_costs_pct": 0.10
+}

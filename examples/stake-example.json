@@ -1,0 +1,14 @@
+{
+  "name": "Seed check into a friend's B2B startup (fictional)",
+  "deal_type": "stake",
+  "currency": "USD",
+  "check": 50000,
+  "entry_post_money": 8000000,
+  "dilution_to_exit": 0.45,
+  "scenarios": [
+    {"name": "Fails", "probability": 0.55, "exit_value": 0, "years": 4},
+    {"name": "Acqui-hire", "probability": 0.20, "exit_value": 10000000, "years": 4},
+    {"name": "Solid exit", "probability": 0.18, "exit_value": 120000000, "years": 7},
+    {"name": "Breakout", "probability": 0.07, "exit_value": 600000000, "years": 9}
+  ]
+}

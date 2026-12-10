@@ -1,0 +1,55 @@
+{
+  "company": "Example Software Co (fictional)",
+  "ticker": "EXSW",
+  "as_of": "2026-12-09",
+  "currency": "USD",
+  "units": "millions (per-share figures in USD)",
+  "price": 85.0,
+  "shares_out": 400,
+  "net_debt": -1200,
+  "base_revenue": 6000,
+  "base_fcf_margin": 0.22,
+  "hurdle_rate": 0.10,
+  "horizon_years": 5,
+  "margin_of_safety": 0.20,
+  "terminal_growth": 0.03,
+  "historicals": {
+    "years": [2021, 2022, 2023, 2024, 2025],
+    "revenue": [3500, 4100, 4700, 5350, 6000],
+    "gross_profit": [2700, 3200, 3700, 4250, 4800],
+    "operating_income": [350, 480, 700, 900, 1080],
+    "fcf": [600, 750, 950, 1150, 1320]
+  },
+  "scenarios": [
+    {
+      "name": "Bear",
+      "probability": 0.25,
+      "revenue_growth_start": 0.06,
+      "revenue_growth_end": 0.03,
+      "fcf_margin_end": 0.18,
+      "exit_multiple": 14,
+      "annual_dilution": 0.015,
+      "thesis": "Seat compression from AI agents; pricing power erodes; growth halves."
+    },
+    {
+      "name": "Base",
+      "probability": 0.50,
+      "revenue_growth_start": 0.11,
+      "revenue_growth_end": 0.07,
+      "fcf_margin_end": 0.27,
+      "exit_multiple": 20,
+      "annual_dilution": 0.01,
+      "thesis": "Net retention holds near 110%; operating leverage lifts margins 5 points."
+    },
+    {
+      "name": "Bull",
+      "probability": 0.25,
+      "revenue_growth_start": 0.16,
+      "revenue_growth_end": 0.11,
+      "fcf_margin_end": 0.32,
+      "exit_multiple": 25,
+      "annual_dilution": 0.01,
+      "thesis": "Usage-based AI add-ons expand wallet share; mid-teens growth sustained."
+    }
+  ]
+}

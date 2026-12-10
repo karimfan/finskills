@@ -1,0 +1,48 @@
+{
+  "name": "Two-location laundromat acquisition (fictional)",
+  "deal_type": "business",
+  "currency": "USD",
+  "hold_years": 7,
+  "uses": {
+    "purchase_price": 1150000,
+    "closing_and_diligence": 30000,
+    "deferred_equipment_repairs": 40000,
+    "working_capital": 25000
+  },
+  "loans": [
+    {
+      "name": "SBA 7(a)",
+      "amount": 862500,
+      "rate": 0.1025,
+      "amort_years": 10
+    },
+    {
+      "name": "Seller note",
+      "amount": 115000,
+      "rate": 0.06,
+      "amort_years": 5,
+      "interest_only_years": 2
+    }
+  ],
+  "operations": {
+    "revenue_year1": 720000,
+    "revenue_growth": 0.025,
+    "variable_costs_pct": {
+      "utilities_water_gas": 0.18,
+      "supplies_and_card_fees": 0.04
+    },
+    "fixed_costs": {
+      "rent": 110000,
+      "attendants": 95000,
+      "general_manager": 55000,
+      "repairs_and_maintenance": 25000,
+      "insurance_and_other": 22000
+    },
+    "fixed_cost_growth": 0.03,
+    "capex_pct_revenue": 0.02,
+    "manager_salary": 55000
+  },
+  "exit_basis": "sde",
+  "exit_multiple": 3.0,
+  "selling_costs_pct": 0.08
+}

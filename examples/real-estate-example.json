@@ -1,0 +1,32 @@
+{
+  "name": "Eight-unit apartment building (fictional)",
+  "deal_type": "real_estate",
+  "currency": "USD",
+  "hold_years": 7,
+  "uses": {
+    "purchase_price": 1600000,
+    "closing_costs": 40000,
+    "initial_repairs": 60000
+  },
+  "loans": [
+    {"name": "Bank loan", "ltv": 0.70, "rate": 0.0675, "amort_years": 30}
+  ],
+  "operations": {
+    "gross_rent_year1": 172800,
+    "other_income_year1": 4800,
+    "rent_growth": 0.03,
+    "vacancy_pct": 0.05,
+    "management_pct": 0.08,
+    "opex": {
+      "property_tax": 20000,
+      "insurance": 9600,
+      "repairs_and_maintenance": 10400,
+      "utilities_common": 6000,
+      "landscaping_and_other": 3000
+    },
+    "opex_growth": 0.03,
+    "capex_reserve": 4000
+  },
+  "exit_cap_rate": 0.065,
+  "selling_costs_pct": 0.06
+}
