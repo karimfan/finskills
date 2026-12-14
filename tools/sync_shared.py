@@ -21,7 +21,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SHARED = ROOT / "shared"
-SKILLS = ("equity-research", "private-deal-analysis")
+SKILLS = ("equity-research", "private-deal-analysis", "opportunity-scout")
 
 
 def pairs():

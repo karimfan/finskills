@@ -1,0 +1,105 @@
+{
+  "name": "Example scout: field-service and records-heavy niches (illustrative numbers, not research)",
+  "founder": {
+    "mode": "bootstrap",
+    "capital_available": 600000
+  },
+  "candidates": [
+    {
+      "name": "Septic and liquid-waste haulers",
+      "scores": {
+        "pain": 4,
+        "willingness_to_pay": 4,
+        "market_size": 3,
+        "incumbent_weakness": 4,
+        "reachability": 4,
+        "expansion": 4,
+        "why_now": 3,
+        "founder_fit": 3
+      },
+      "evidence": {
+        "pain": "Illustrative: dispatch on whiteboards, manifests and county pump reports filled by hand",
+        "willingness_to_pay": "Illustrative: operators already pay for generic field-service tools they say fit badly",
+        "incumbent_weakness": "Illustrative: two legacy desktop vendors with dated reviews; horizontal FSM tools lack disposal manifests",
+        "reachability": "Illustrative: state pumper associations, one national trade show, active owner forums",
+        "expansion": "Illustrative: card and ACH payments on every job, route optimisation, compliance filing"
+      },
+      "validation": {
+        "interviews": 6,
+        "commitments": 1
+      },
+      "deep_dive": {
+        "years": 5,
+        "segments": [
+          {"name": "Owner-operator (1-3 trucks)", "businesses": 8000, "addressable_pct": 0.6, "arpa": 2400, "fintech_arpa": 600},
+          {"name": "Multi-truck (4-15 trucks)", "businesses": 3500, "addressable_pct": 0.8, "arpa": 7200, "fintech_arpa": 2400},
+          {"name": "Regional (16+ trucks)", "businesses": 500, "addressable_pct": 0.5, "arpa": 24000, "fintech_arpa": 8000}
+        ],
+        "plan": {
+          "new_customers": [40, 90, 150, 220, 280],
+          "churn": 0.15,
+          "arpa": 4800,
+          "arpa_growth": 0.03,
+          "fintech_arpa": 1200,
+          "gross_margin": 0.80,
+          "fintech_margin": 0.50,
+          "cac": 3500,
+          "fixed_costs": [180000, 320000, 520000, 750000, 950000],
+          "build_cost": 120000,
+          "arr_multiple": 4
+        }
+      }
+    },
+    {
+      "name": "Independent court-reporting agencies",
+      "scores": {
+        "pain": 4,
+        "willingness_to_pay": 3,
+        "market_size": 2,
+        "incumbent_weakness": 3,
+        "reachability": 4,
+        "expansion": 2,
+        "why_now": 4,
+        "founder_fit": 2
+      },
+      "evidence": {
+        "pain": "Illustrative: scheduling and transcript delivery run on email and spreadsheets",
+        "reachability": "Illustrative: national and state reporter associations",
+        "why_now": "Illustrative: speech-to-text changes the economics of transcript production"
+      }
+    },
+    {
+      "name": "Small municipal water utilities (compliance reporting)",
+      "scores": {
+        "pain": 4,
+        "willingness_to_pay": 3,
+        "market_size": 3,
+        "incumbent_weakness": 3,
+        "reachability": 2,
+        "expansion": 2,
+        "why_now": 3,
+        "founder_fit": 2
+      },
+      "evidence": {
+        "pain": "Illustrative: monthly sampling reports compiled by hand for the state regulator",
+        "reachability": "Illustrative: public procurement, long budget cycles, council approval"
+      }
+    },
+    {
+      "name": "Commercial pollination brokers",
+      "scores": {
+        "pain": 3,
+        "willingness_to_pay": 2,
+        "market_size": 1,
+        "incumbent_weakness": 5,
+        "reachability": 3,
+        "expansion": 2,
+        "why_now": 2,
+        "founder_fit": 2
+      },
+      "evidence": {
+        "incumbent_weakness": "Illustrative: no dedicated software; phone and spreadsheets"
+      }
+    }
+  ]
+}

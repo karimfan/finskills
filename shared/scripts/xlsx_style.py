@@ -1,4 +1,4 @@
-"""Workbook conventions shared by equity_model.py and deal_model.py.
+"""Workbook conventions shared by every skill's model script.
 
 Banker-style colour code so a reader can audit the model:
   blue font   = hard-coded input (change these)

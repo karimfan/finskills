@@ -9,6 +9,7 @@ runtimes that load `SKILL.md` folders.
 |---|---|---|
 | [`equity-research`](equity-research/SKILL.md) | Listed stocks: how the business creates value, growth drivers, returns on capital, moat, market expectations (reverse DCF), bull/base/bear valuation, 12-month target, risks | **Buy / Watch / Pass** + conviction + buy-below price |
 | [`private-deal-analysis`](private-deal-analysis/SKILL.md) | Your own private deals: franchise, existing small business, real estate, private stake / syndication / LP. Private-equity lens: value, price to pay, IRR/MOIC, payback, break-even, debt coverage, risks, personal fit | **Pursue / Negotiate / Pass** + max price + terms |
+| [`opportunity-scout`](opportunity-scout/SKILL.md) | Finding a vertical software niche to build in: longlist of under-served industries, evidence-backed scorecard with knockouts, incumbent teardown, bottom-up TAM/SAM, wedge and payments monetization, go-to-market, LTV/CAC, funding need, validation plan | **Build / Validate / Pass** per niche + validation tests |
 
 Each run produces a Markdown **investment memo** and a formula-driven
 **Excel model**. Blue cells are inputs; change one and the model recalculates.
@@ -21,6 +22,7 @@ Claude Code:
 ```bash
 ln -s "$PWD/equity-research" ~/.claude/skills/equity-research
 ln -s "$PWD/private-deal-analysis" ~/.claude/skills/private-deal-analysis
+ln -s "$PWD/opportunity-scout" ~/.claude/skills/opportunity-scout
 pip install -r requirements.txt        # openpyxl, for the workbook
 export SEC_USER_AGENT="Your Name research you@example.com"   # SEC requires a contact
 ```
@@ -32,7 +34,8 @@ Every skill folder is self-contained, so it works on its own.
 ```
 equity-research/           SKILL.md, references/, scripts/ (edgar, equity_model, fincalc, xlsx_style)
 private-deal-analysis/     SKILL.md, references/, scripts/ (deal_model, fincalc, xlsx_style)
-shared/                    source of truth for files both skills ship (see below)
+opportunity-scout/         SKILL.md, references/, scripts/ (opportunity_model, fincalc, xlsx_style)
+shared/                    source of truth for files every skill ships (see below)
 examples/                  fictional inputs for every model; also test fixtures
 tests/                     pytest suite
 tools/sync_shared.py       copies shared/ into each skill
@@ -56,9 +59,10 @@ copy drifts.
 python equity-research/scripts/equity_model.py examples/equity-example.json --out out/exsw.xlsx
 python private-deal-analysis/scripts/deal_model.py examples/real-estate-example.json --out out/8-unit.xlsx
 python equity-research/scripts/edgar.py financials MSFT --years 5
+python opportunity-scout/scripts/opportunity_model.py examples/opportunity-example.json --out out/scout.xlsx
 ```
 
-All examples are fictional companies and deals.
+All examples are fictional companies, deals and illustrative niches.
 
 ## Defaults
 
@@ -70,6 +74,8 @@ All defaults can be overridden per analysis.
 | Franchise / small business | 20% IRR | cash payback ≤ 4 yrs, DSCR ≥ 1.5 |
 | Real estate | 12% levered IRR | year-1 cash-on-cash ≥ 8%, DSCR ≥ 1.25 |
 | Private stake / LP | 25% expected IRR | loss probability reported |
+| Software niche, bootstrap | LTV/CAC ≥ 3×, CAC payback ≤ 12 mo | SAM ≥ $20M, year-5 ARR ≥ $1M, peak funding ≤ your capital |
+| Software niche, venture | LTV/CAC ≥ 3×, CAC payback ≤ 18 mo | SAM ≥ $250M, year-5 ARR ≥ $10M |
 
 ## Tests
 

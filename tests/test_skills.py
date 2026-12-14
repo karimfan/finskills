@@ -11,7 +11,7 @@ import yaml
 
 from conftest import EXAMPLES, ROOT, load_script
 
-SKILLS = ["equity-research", "private-deal-analysis"]
+SKILLS = ["equity-research", "private-deal-analysis", "opportunity-scout"]
 
 
 def frontmatter(skill):
@@ -59,6 +59,12 @@ def test_shared_copies_in_sync():
 def test_examples_are_valid():
     em = load_script("equity-research", "equity_model")
     dm = load_script("private-deal-analysis", "deal_model")
+    om = load_script("opportunity-scout", "opportunity_model")
     for f in EXAMPLES.glob("*.json"):
         data = json.loads(f.read_text())
-        (dm.normalize if "deal_type" in data else em.normalize)(data)
+        if "candidates" in data:
+            om.normalize(data)
+        elif "deal_type" in data:
+            dm.normalize(data)
+        else:
+            em.normalize(data)
